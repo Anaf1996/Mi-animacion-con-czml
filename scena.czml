@@ -1,0 +1,159 @@
+[
+  {
+    "id": "document",
+    "name": "Ejemplo CZML – Colombia figuras",
+    "version": "1.0",
+    "clock": {
+      "interval": "2025-08-15T00:00:00Z/2025-08-15T00:05:00Z",
+      "currentTime": "2025-08-15T00:00:00Z",
+      "multiplier": 90000,
+      "range": "LOOP_STOP"
+    }
+  },
+  {
+    "id": "shape_bogota_ellipse",
+    "name": "Bogotá – Elipse animada",
+    "position": { "cartographicDegrees": [-74.096, 4.629, 0] },
+    "ellipse": {
+      "semiMajorAxis": [
+        { "interval": "2025-08-15T00:00:00Z/2025-08-15T00:01:00Z", "number": 20000 },
+        { "interval": "2025-08-15T00:01:00Z/2025-08-15T00:02:00Z", "number": 40000 },
+        { "interval": "2025-08-15T00:02:00Z/2025-08-15T00:03:00Z", "number": 60000 },
+        { "interval": "2025-08-15T00:03:00Z/2025-08-15T00:04:00Z", "number": 40000 },
+        { "interval": "2025-08-15T00:04:00Z/2025-08-15T00:05:00Z", "number": 25000 }
+      ],
+      "semiMinorAxis": [
+        { "interval": "2025-08-15T00:00:00Z/2025-08-15T00:01:00Z", "number": 20000 },
+        { "interval": "2025-08-15T00:01:00Z/2025-08-15T00:02:00Z", "number": 40000 },
+        { "interval": "2025-08-15T00:02:00Z/2025-08-15T00:03:00Z", "number": 60000 },
+        { "interval": "2025-08-15T00:03:00Z/2025-08-15T00:04:00Z", "number": 40000 },
+        { "interval": "2025-08-15T00:04:00Z/2025-08-15T00:05:00Z", "number": 25000 }
+      ],
+      "height": 0,
+      "heightReference": "NONE",
+      "extrudedHeight": [
+        { "interval": "2025-08-15T00:00:00Z/2025-08-15T00:01:00Z", "number": 100000 },
+        { "interval": "2025-08-15T00:01:00Z/2025-08-15T00:02:00Z", "number": 300000 },
+        { "interval": "2025-08-15T00:02:00Z/2025-08-15T00:03:00Z", "number": 500000 },
+        { "interval": "2025-08-15T00:03:00Z/2025-08-15T00:04:00Z", "number": 700000 },
+        { "interval": "2025-08-15T00:04:00Z/2025-08-15T00:05:00Z", "number": 900000 }
+      ],
+      "extrudedHeightReference": "NONE",
+      "material": {
+        "solidColor": {
+          "color": [
+            { "interval": "2025-08-15T00:00:00Z/2025-08-15T00:01:00Z", "rgba": [255, 0, 0, 160] },
+            { "interval": "2025-08-15T00:01:00Z/2025-08-15T00:02:00Z", "rgba": [255, 165, 0, 160] },
+            { "interval": "2025-08-15T00:02:00Z/2025-08-15T00:03:00Z", "rgba": [255, 255, 0, 160] },
+            { "interval": "2025-08-15T00:03:00Z/2025-08-15T00:04:00Z", "rgba": [0, 128, 0, 160] },
+            { "interval": "2025-08-15T00:04:00Z/2025-08-15T00:05:00Z", "rgba": [0, 0, 255, 160] }
+          ]
+        }
+      },
+      "outline": true,
+      "outlineColor": { "rgba": [0, 0, 0, 200] }
+    }
+  },
+  {
+    "id": "shape_medellin_triangle",
+    "name": "Medellín – Triángulo animado",
+    "polygon": {
+      "positions": {
+        "cartographicDegrees": [
+          -75.6, 6.25, 0,
+          -75.4, 6.45, 0,
+          -75.4, 6.05, 0,
+          -75.6, 6.25, 0
+        ]
+      },
+      "height": 0,
+      "extrudedHeight": [
+        { "interval": "2025-08-15T00:00:00Z/2025-08-15T00:01:00Z", "number": 80000 },
+        { "interval": "2025-08-15T00:01:00Z/2025-08-15T00:02:00Z", "number": 200000 },
+        { "interval": "2025-08-15T00:02:00Z/2025-08-15T00:03:00Z", "number": 350000 },
+        { "interval": "2025-08-15T00:03:00Z/2025-08-15T00:04:00Z", "number": 200000 },
+        { "interval": "2025-08-15T00:04:00Z/2025-08-15T00:05:00Z", "number": 120000 }
+      ],
+      "material": {
+        "solidColor": {
+          "color": [
+            { "interval": "2025-08-15T00:00:00Z/2025-08-15T00:01:00Z", "rgba": [255, 0, 0, 160] },
+            { "interval": "2025-08-15T00:01:00Z/2025-08-15T00:02:00Z", "rgba": [255, 165, 0, 160] },
+            { "interval": "2025-08-15T00:02:00Z/2025-08-15T00:03:00Z", "rgba": [255, 255, 0, 160] },
+            { "interval": "2025-08-15T00:03:00Z/2025-08-15T00:04:00Z", "rgba": [0, 128, 0, 160] },
+            { "interval": "2025-08-15T00:04:00Z/2025-08-15T00:05:00Z", "rgba": [0, 0, 255, 160] }
+          ]
+        }
+      },
+      "outline": true,
+      "outlineColor": { "rgba": [0, 0, 0, 200] }
+    }
+  },
+  {
+    "id": "shape_cali_pentagon",
+    "name": "Cali – Pentágono animado",
+    "polygon": {
+      "positions": {
+        "cartographicDegrees": [
+          -76.5, 3.6, 0,
+          -76.3, 3.45, 0,
+          -76.5, 3.3, 0,
+          -76.7, 3.35, 0,
+          -76.7, 3.55, 0,
+          -76.5, 3.6, 0
+        ]
+      },
+      "height": 0,
+      "extrudedHeight": [
+        { "interval": "2025-08-15T00:00:00Z/2025-08-15T00:01:00Z", "number": 60000 },
+        { "interval": "2025-08-15T00:01:00Z/2025-08-15T00:02:00Z", "number": 150000 },
+        { "interval": "2025-08-15T00:02:00Z/2025-08-15T00:03:00Z", "number": 250000 },
+        { "interval": "2025-08-15T00:03:00Z/2025-08-15T00:04:00Z", "number": 150000 },
+        { "interval": "2025-08-15T00:04:00Z/2025-08-15T00:05:00Z", "number": 90000 }
+      ],
+      "material": {
+        "solidColor": {
+          "color": [
+            { "interval": "2025-08-15T00:00:00Z/2025-08-15T00:01:00Z", "rgba": [255, 0, 0, 160] },
+            { "interval": "2025-08-15T00:01:00Z/2025-08-15T00:02:00Z", "rgba": [255, 165, 0, 160] },
+            { "interval": "2025-08-15T00:02:00Z/2025-08-15T00:03:00Z", "rgba": [255, 255, 0, 160] },
+            { "interval": "2025-08-15T00:03:00Z/2025-08-15T00:04:00Z", "rgba": [0, 128, 0, 160] },
+            { "interval": "2025-08-15T00:04:00Z/2025-08-15T00:05:00Z", "rgba": [0, 0, 255, 160] }
+          ]
+        }
+      },
+      "outline": true,
+      "outlineColor": { "rgba": [0, 0, 0, 200] }
+    }
+  },
+  {
+    "id": "shape_barranquilla_rectangle",
+    "name": "Barranquilla – Rectángulo animado",
+    "rectangle": {
+      "coordinates": {
+        "wsenDegrees": [-74.9, 10.8, -74.6, 11.1]
+      },
+      "height": 0,
+      "extrudedHeight": [
+        { "interval": "2025-08-15T00:00:00Z/2025-08-15T00:01:00Z", "number": 50000 },
+        { "interval": "2025-08-15T00:01:00Z/2025-08-15T00:02:00Z", "number": 120000 },
+        { "interval": "2025-08-15T00:02:00Z/2025-08-15T00:03:00Z", "number": 200000 },
+        { "interval": "2025-08-15T00:03:00Z/2025-08-15T00:04:00Z", "number": 120000 },
+        { "interval": "2025-08-15T00:04:00Z/2025-08-15T00:05:00Z", "number": 80000 }
+      ],
+      "material": {
+        "solidColor": {
+          "color": [
+            { "interval": "2025-08-15T00:00:00Z/2025-08-15T00:01:00Z", "rgba": [255, 0, 0, 160] },
+            { "interval": "2025-08-15T00:01:00Z/2025-08-15T00:02:00Z", "rgba": [255, 165, 0, 160] },
+            { "interval": "2025-08-15T00:02:00Z/2025-08-15T00:03:00Z", "rgba": [255, 255, 0, 160] },
+            { "interval": "2025-08-15T00:03:00Z/2025-08-15T00:04:00Z", "rgba": [0, 128, 0, 160] },
+            { "interval": "2025-08-15T00:04:00Z/2025-08-15T00:05:00Z", "rgba": [0, 0, 255, 160] }
+          ]
+        }
+      },
+      "outline": true,
+      "outlineColor": { "rgba": [0, 0, 0, 200] }
+    }
+  }
+]
